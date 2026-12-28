@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kivrenza is a local statistical language for writing claims about data, testing reversals, and replaying evidence.">
+  <meta name="theme-color" content="#080f2a">
+  <title>Kivrenza | Ask what would change the answer</title>
+  <link rel="icon" type="image/png" href="kivrenza.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Kivrenza home">
+        <img src="kivrenza.png" alt="" width="40" height="40">
+        <span>Kivrenza</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#example">Example</a>
+        <a href="#docs">Docs</a>
+        <a class="nav-release" href="https://github.com/mqfarooqi1/kivrenza-lang/releases/tag/v1.0">v1.0 release</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="kicker">A local statistical language</p>
+          <h1 id="hero-title">Ask what would change the <em>answer.</em></h1>
+          <p class="hero-description">Write a claim about your data, find the smallest change that reverses it, and save evidence someone else can replay.</p>
+          <div class="hero-actions">
+            <a class="button" href="#example">See a worked example <span aria-hidden="true">↓</span></a>
+            <a class="quiet-link" href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/GUIDE.md">Read the language guide <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="sample">
+          <figcaption><span>waits.kvz</span><span>Illustrative data</span></figcaption>
+          <pre><code><span class="keyword">from</span> <span class="literal">"waits.csv"</span>
+<span class="keyword">ask</span> mean of minutes by cohort
+<span class="keyword">is</span> recent below previous?
+<span class="keyword">challenge</span> shorter by removing up to <span class="literal">2</span> records</code></pre>
+          <div class="sample-result">
+            <span>Recent cohort mean</span>
+            <strong>9 <span aria-hidden="true">→</span><span class="sr-only"> to </span> 10.5 min</strong>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap section capabilities" aria-labelledby="capabilities-title">
+      <h2 id="capabilities-title">From a claim to a checkable result</h2>
+      <div class="capability-grid">
+        <article>
+          <h3>Compare groups</h3>
+          <p>Write a precise comparison and test how added or removed observations affect it.</p>
+          <a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/ASK.md">Writing questions <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>Replay evidence</h3>
+          <p>Export a supported result and verify it independently against the inputs that produced it.</p>
+          <a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/PORTABLE_EVIDENCE.md">Portable evidence <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>Test decisions</h3>
+          <p>Trace estimates, compare scenarios, and check whether a decision holds when assumptions change.</p>
+          <a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/CERTIFIED_RESILIENCE.md">Decision resilience <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="example" class="section example" aria-labelledby="example-title">
+      <div class="wrap example-inner">
+        <div>
+          <p class="kicker">Worked example</p>
+          <h2 id="example-title">One removal reverses the comparison</h2>
+          <p>Three recent waits average 9 minutes. The previous cohort averages 10. In a hypothetical replay, removing the six-minute observation raises the recent mean to 10.5. One removal is enough.</p>
+          <p>A reversal measures sensitivity to the recorded observations. Keep the source data intact when you replay it.</p>
+        </div>
+        <div class="results">
+          <table>
+            <caption>Mean wait in minutes</caption>
+            <thead><tr><th scope="col">Replay</th><th scope="col">Recent</th><th scope="col">Previous</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Original input</th><td>9</td><td>10</td></tr>
+              <tr class="changed"><th scope="row">One removal</th><td>10.5</td><td>10</td></tr>
+            </tbody>
+          </table>
+          <a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/SHORT.md">Run the bundled reversal example <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="docs" class="wrap section docs" aria-labelledby="docs-title">
+      <div>
+        <h2 id="docs-title">Get started with v1.0</h2>
+        <p>Authorised users can download the Python wheel and VS Code extension from the private release. The Python wheel requires CPython 3.10 or later.</p>
+        <a class="button" href="https://github.com/mqfarooqi1/kivrenza-lang/releases/tag/v1.0">Open the private release <span aria-hidden="true">↗</span></a>
+      </div>
+      <ul aria-label="Documentation">
+        <li><a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/GUIDE.md">Language guide</a></li>
+        <li><a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/REPRODUCE.md">Reproduce a reference result</a></li>
+        <li><a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/MIGRATION.md">Migration guide</a></li>
+        <li><a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/SUPPORT.md">Support policy</a></li>
+        <li><a href="https://github.com/mqfarooqi1/kivrenza-lang/blob/v1.0/KNOWN_LIMITS.md">Known limits</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="Kivrenza home"><img src="kivrenza.png" alt="" width="32" height="32"><span>Kivrenza</span></a>
+      <a href="https://github.com/mqfarooqi1/kivrenza-lang">Private GitHub repository <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
