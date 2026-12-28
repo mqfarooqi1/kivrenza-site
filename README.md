@@ -2,7 +2,7 @@
 
 [Visit the landing page](https://mqfarooqi1.github.io/kivrenza-site/) · [Sign up for the analyst pilot](https://mqfarooqi1.github.io/kivrenza-site/#pilot)
 
-This repository hosts the public overview, worked example, and pilot sign-up page for Kivrenza. The source code, v1.0 downloads, and pilot materials require private access. Sign-up responses are stored in Tally and are available to authorised organisers.
+This repository hosts the public overview, worked example, and pilot sign-up page for Kivrenza. The [v1.0 source snapshot](https://github.com/mqfarooqi1/kivrenza-v1) is public. The private release and pilot materials require authorised access. Sign-up responses are stored in Tally and are available to authorised organisers.
 
 ## Preview the site
 
